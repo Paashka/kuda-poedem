@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /trips
+Disallow: /favorites
+Sitemap: http://localhost:3001/sitemap.xml

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Куда поедем? — Подбор и онлайн-бронирование туров по России</title>
+    <meta
+      name="description"
+      content="Онлайн-турагентство «Куда поедем?»: подбор авторских и классических туров по России по бюджету, длительности и интересам с мгновенным расчётом стоимости."
+    />
+    <meta name="keywords" content="туры по России, онлайн турагентство, Куда поедем, отдых на море, туры в горы, экскурсионные туры" />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#2669FF" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="canonical" href="http://localhost:3001/" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Куда поедем? — Онлайн-турагентство по России" />
+    <meta
+      property="og:description"
+      content="Подберите путешествие мечты под ваш бюджет и сроки за 1 минуту: 27 направлений по всей России."
+    />
+    <meta property="og:locale" content="ru_RU" />
+
+    <!-- Структурированные данные Schema.org (TravelAgency) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "TravelAgency",
+        "name": "Онлайн-турагентство «Куда поедем?»",
+        "description": "Информационная система подбора и онлайн-бронирования туров по России.",
+        "url": "http://localhost:3001/",
+        "priceRange": "24000-175000 RUB",
+        "areaServed": "RU"
+      }
+    </script>
+
+    <!-- Предзагрузка критического фонового изображения Hero-блока -->
+    <link
+      rel="preload"
+      as="image"
+      href="https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=1200&q=75&fm=webp"
+    />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  </head>
+  <body>
+    <a href="#main-content" class="visually-hidden-focusable position-absolute top-0 start-0 m-2 btn btn-primary btn-sm z-3">
+      Перейти к основному содержимому
+    </a>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
