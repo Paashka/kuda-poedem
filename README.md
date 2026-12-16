@@ -14,7 +14,7 @@
 контейнером.
 
 ```bash
-git clone <URL-репозитория>
+git clone https://github.com/Paashka/kuda-poedem.git
 cd kuda-poedem
 docker compose up --build -d
 ```
