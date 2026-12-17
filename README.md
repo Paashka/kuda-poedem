@@ -6,7 +6,7 @@
 
 **Стек:** React 18, Vite, Express, PostgreSQL.
 
-## Быстрый запуск через Docker (ПР №13)
+## Быстрый запуск
 
 На другой машине понадобятся только [Docker Desktop](https://www.docker.com/products/docker-desktop/)
 (Docker Engine с плагином Compose V2) и Git. Node.js и PostgreSQL устанавливать не нужно:
@@ -16,7 +16,9 @@
 ```bash
 git clone https://github.com/Paashka/kuda-poedem.git
 cd kuda-poedem
-docker compose up --build -d
+npm install
+npm run build
+npm run server
 ```
 
 После запуска приложение доступно по адресу **http://localhost:3001**.
@@ -53,13 +55,6 @@ docker compose down -v        # остановить и удалить такж�
 Значения по умолчанию предназначены для локального запуска и проверки работы. Для
 публичного развёртывания задайте собственный пароль в `.env`.
 
-Пример с другим паролем и портом:
-
-```bash
-POSTGRES_PASSWORD=my-secret-password APP_PORT=8080 docker compose up --build -d
-```
-
-После этого приложение будет доступно по адресу `http://localhost:8080`.
 
 ### Проверка работоспособности
 
@@ -105,20 +100,6 @@ curl http://localhost:3001/api/tours
 Для разработки клиентской части удобно использовать `npm run dev` (Vite) и
 `npm run server` в двух терминалах: Vite проксирует запросы `/api` на порт `3001`.
 
-## Тесты
-
-```bash
-# Unit-тесты сервера и клиента (без БД и браузера)
-npm test
-
-# Интеграционные тесты REST API и PostgreSQL
-TEST_DATABASE_URL="postgres://postgres:12344321@127.0.0.1:5432/kuda_poedem_test" \
-npm run test:integration
-```
-
-Интеграционные тесты требуют отдельную базу, имя которой оканчивается на `_test`:
-её схема будет пересоздана при запуске. Все тесты можно запустить командой
-`npm run test:all`.
 
 ## Структура проекта
 
